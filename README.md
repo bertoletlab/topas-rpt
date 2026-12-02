@@ -24,6 +24,8 @@ al., *"Space- and Time-Defined Monte Carlo Dosimetry Explains Ovarian Cancer
 Cell Viability in Targeted &alpha;-Particle Therapy With Astatine
 211-ParaThanatrace,"* Int. J. Radiat. Oncol. Biol. Phys. 123(3), 2025.
 
+The reproducibility package for that paper (reconstructed decks, run scripts, reference results; the original decks are missing) is the frozen study [`onecha-2025-pptt`](https://github.com/bertoletlab/topas-rpt-studies/tree/onecha-2025-pptt-v1/onecha-2025-pptt) at tag `onecha-2025-pptt-v1`.
+
 ## Requirements
 
 - OpenTOPAS 4.3.0
